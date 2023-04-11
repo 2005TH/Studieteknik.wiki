@@ -4,3 +4,9 @@
 Markdowns: [Tutorial](https://www.markdowntutorial.com/)
 
 * [Italics and bold](https://github.com/2005TH/Studieteknik/wiki/Italics-and-Bold)
+* [Headers](https://github.com/2005TH/Studieteknik/wiki/Headers)
+* [Links](https://github.com/2005TH/Studieteknik/wiki/Links)
+* [Images](https://github.com/2005TH/Studieteknik/wiki/Images)
+* [Blackqoutes](https://github.com/2005TH/Studieteknik/wiki/Blackquotes)
+* [Lists](https://github.com/2005TH/Studieteknik/wiki/Lists)
+* [Paragraphs](https://github.com/2005TH/Studieteknik/wiki/Paragraphs)
